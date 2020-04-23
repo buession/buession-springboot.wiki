@@ -17,8 +17,13 @@
 
 ## Maven
 
-- https://search.maven.org/search?q=g:com.buession.springboot
-- https://mvnrepository.com/search?q=com.buession.springboot
+- [https://search.maven.org/search?q=g:com.buession.springboot](https://search.maven.org/search?q=g:com.buession.springboot)
+- [https://mvnrepository.com/search?q=com.buession.springboot](https://mvnrepository.com/search?q=com.buession.springboot)
+
+## Documentation
+
+- 参考文档 [https://springboot.buession.com/](https://springboot.buession.com/)
+- API Reference [https://springboot.buession.com/doc/](https://springboot.buession.com/doc/)
 
 ## License
 
